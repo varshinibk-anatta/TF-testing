@@ -17,11 +17,11 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Welcome to our store",
+            "text": "Up To 30% Off • Winter Sale  <strong>SHOP</strong>",
             "link": "",
-            "font": "var(--font-subheading--family)",
-            "font_size": "0.75rem",
-            "weight": "",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "weight": "400",
             "letter_spacing": "normal",
             "case": "none"
           },
@@ -35,10 +35,11 @@
       "settings": {
         "speed": 5,
         "section_width": "page-width",
-        "color_scheme": "scheme-1",
-        "divider_width": 1,
-        "padding-block-start": 15,
-        "padding-block-end": 15
+        "color_scheme": "scheme-7",
+        "divider_width": 0,
+        "padding-block-start": 4,
+        "padding-block-end": 4,
+        "find_store_text": "Find a Store"
       }
     },
     "header_section": {
